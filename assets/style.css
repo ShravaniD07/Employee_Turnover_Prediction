@@ -1,0 +1,62 @@
+
+/* Main application */
+.stApp {
+    background-color: #fdfeff;
+    color: #172033;
+}
+
+/* Main content spacing */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1450px;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #14213D;
+}
+
+[data-testid="stSidebar"] * {
+    color: #FFFFFF;
+}
+
+/* Sidebar divider */
+[data-testid="stSidebar"] hr {
+    border-color: #344563;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #172B4D;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background-color: #eeeeee;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #f1f2f3;
+    box-shadow: 0 2px 8px rgba(20, 33, 61, 0.04);
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #2457A7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 0.55rem 1rem;
+}
+
+.stButton > button:hover {
+    background-color: #173D78;
+    color: rgb(255, 255, 255);
+}
+
+/* Dataframes */
+[data-testid="stDataFrame"] {
+    border: 1px solid #dbdde1;
+    border-radius: 10px;
+}
