@@ -38,7 +38,7 @@ if css_file.exists():
 def load_model():
 
     return joblib.load(
-        BASE_DIR / "models\employee_turnover_model.pkl"
+        BASE_DIR / "models/employee_turnover_model.pkl"
     )
 
 model = load_model()
@@ -50,7 +50,7 @@ model = load_model()
 @st.cache_data
 def load_data():
 
-    df = pd.read_csv(BASE_DIR / "dataset\employee_data.csv")
+    df = pd.read_csv(BASE_DIR / "dataset/employee_data.csv")
 
     df = df.drop_duplicates().copy()
 
