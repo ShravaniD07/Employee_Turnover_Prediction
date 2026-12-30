@@ -36,7 +36,7 @@ if css_file.exists():
 @st.cache_data
 def load_data():
 
-    df = pd.read_csv(BASE_DIR / "employee_data.csv")
+    df = pd.read_csv(BASE_DIR / "dataset\employee_data.csv")
 
     df = df.drop_duplicates().copy()
 

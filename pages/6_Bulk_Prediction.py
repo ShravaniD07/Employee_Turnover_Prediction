@@ -32,7 +32,7 @@ st.write(
 )
 
 # Load the trained model
-MODEL_PATH = Path(__file__).resolve().parents[1] / "employee_turnover_model.pkl"
+MODEL_PATH = Path(__file__).resolve().parents[1] / "models\employee_turnover_model.pkl"
 
 try:
     model = joblib.load(MODEL_PATH)

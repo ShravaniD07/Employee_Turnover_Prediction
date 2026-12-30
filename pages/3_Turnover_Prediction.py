@@ -37,7 +37,7 @@ if css_file.exists():
 @st.cache_resource
 def load_model():
     return joblib.load(
-        BASE_DIR / "employee_turnover_model.pkl"
+        BASE_DIR / "models\employee_turnover_model.pkl"
     )
 
 model = load_model()

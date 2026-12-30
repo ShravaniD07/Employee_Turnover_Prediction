@@ -33,7 +33,7 @@ if css_file.exists():
 
 @st.cache_data
 def load_data():
-    df = pd.read_csv("employee_data.csv")
+    df = pd.read_csv("dataset\employee_data.csv")
     df = df.drop_duplicates().copy()
 
     df["department"] = df["department"].fillna("Unknown")
