@@ -1,8 +1,7 @@
 
-streamlit (version - 1.55.0)
+streamlit==1.55.0
 pandas
 numpy
-scikit-learn
+scikit-learn==1.8.0
 joblib
-matplotlib
-seaborn
+plotly
