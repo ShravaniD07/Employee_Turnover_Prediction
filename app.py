@@ -48,6 +48,8 @@ with st.sidebar:
     - Turnover Prediction
     - Model Evaluation
     - Model Insights
+    - Bulk Prediction
+    - Employee Risk Analysis
     """)
 
     st.divider()
