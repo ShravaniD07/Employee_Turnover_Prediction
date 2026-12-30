@@ -1,0 +1,8 @@
+
+streamlit (version - 1.55.0)
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+seaborn
